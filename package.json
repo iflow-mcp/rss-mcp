@@ -1,5 +1,5 @@
 {
-  "name": "rss-mcp",
+  "name": "@iflow-mcp/rss-mcp",
   "version": "1.0.1",
   "type": "module",
   "main": "dist/index.js",
